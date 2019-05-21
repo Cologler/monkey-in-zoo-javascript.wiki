@@ -1,6 +1,6 @@
 # menu-command.js
 
-MenuCommand provide a OOP way to use GM_MenuCommand API.
+MenuCommand provides an OOP way to use GM_MenuCommand API.
 
 ``` js
 const menu = new MenuCommand();
